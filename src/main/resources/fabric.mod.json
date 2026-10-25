@@ -1,0 +1,29 @@
+{
+	"schemaVersion": 1,
+	"id": "inventoryutils",
+	"version": "${version}",
+	"name": "Inventory Utils",
+	"description": "A lightweight mod which adds various inventory utilities.",
+	"authors": [
+		"Directives"
+	],
+	"contact": {
+		"sources": "https://github.com/DirectivesMods/InventoryUtils",
+		"issues": "https://github.com/DirectivesMods/InventoryUtils/issues"
+	},
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"inventoryutils.InventoryUtils"
+		]
+	},
+	"mixins": [
+		"inventoryutils.mixins.json"
+	],
+	"accessWidener": "inventoryutils.accesswidener",
+	"depends": {
+		"fabricloader": ">=0.19.5",
+		"minecraft": "1.8.9",
+		"oneconfigv1": ">=1.5.0"
+	}
+}

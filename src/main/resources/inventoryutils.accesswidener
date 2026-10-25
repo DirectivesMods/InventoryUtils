@@ -1,0 +1,6 @@
+accessWidener v2 named
+
+accessible field net/minecraft/client/gui/screen/Screen lastUpdateTime J
+accessible method net/minecraft/client/gui/screen/game/inventory/InventoryMenuScreen getSlot (II)Lnet/minecraft/inventory/slot/InventorySlot;
+accessible method net/minecraft/client/gui/screen/game/inventory/InventoryMenuScreen clickSlot (Lnet/minecraft/inventory/slot/InventorySlot;III)V
+accessible field net/minecraft/client/gui/screen/game/inventory/CreativeInventoryScreen selectedTab I

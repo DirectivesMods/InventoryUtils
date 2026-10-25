@@ -1,0 +1,13 @@
+{
+	"required": true,
+	"minVersion": "0.8",
+	"package": "inventoryutils.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"client": [
+		"InventoryMenuScreenMixin",
+		"MinecraftMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}
