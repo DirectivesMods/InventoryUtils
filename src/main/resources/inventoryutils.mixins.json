@@ -4,6 +4,7 @@
 	"package": "inventoryutils.mixin",
 	"compatibilityLevel": "JAVA_25",
 	"client": [
+		"ClientPlayNetworkHandlerMixin",
 		"InventoryMenuScreenMixin",
 		"MinecraftMixin"
 	],
