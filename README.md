@@ -4,6 +4,8 @@
 
 A lightweight Ornithe 1.8.9 mod which adds various inventory utilities.
 
+Everything this mod does is possible by hand in vanilla: the same inventory clicks and item drops, just faster.
+
 ## Features:
 
 ### GUI Item Shifting:
